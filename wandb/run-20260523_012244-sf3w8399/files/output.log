@@ -1,0 +1,62 @@
+
+[1] Fetching data from PostgreSQL...
+Fetched 30000 rows, 25 columns.
+
+[2] Engineering features...
+  Features : 32
+  Target   : {0: 23364, 1: 6636}
+
+[3] Train / test split...
+  Train: 24000  |  Test: 6000
+
+[4] Training XGBoost pipeline...
+  Training complete.
+  Saved model artifact to xgboost_model.joblib
+
+[5] Hold-out evaluation...
+
+=======================================================
+  HOLD-OUT TEST RESULTS  (80/20 split)
+=======================================================
+  Accuracy  : 0.7608
+  ROC-AUC   : 0.7795
+
+  Confusion Matrix
+                   Pred: No Def   Pred: Default
+  Actual: No Def         3719            954
+  Actual: Default         481            846
+
+              precision    recall  f1-score   support
+
+  No Default       0.89      0.80      0.84      4673
+     Default       0.47      0.64      0.54      1327
+
+    accuracy                           0.76      6000
+   macro avg       0.68      0.72      0.69      6000
+weighted avg       0.79      0.76      0.77      6000
+
+=======================================================
+
+[6] Cross-validation...
+
+  5-FOLD CROSS-VALIDATION
+=======================================================
+  Accuracy : 0.7635  ± 0.0048
+  ROC-AUC  : 0.7833  ± 0.0064
+=======================================================
+
+[7] Feature importance...
+
+  TOP 10 FEATURES BY IMPORTANCE
+=======================================================
+  max_delay                 0.4021  ########################################################################################################################
+  pay_0                     0.1378  #########################################
+  times_late                0.0912  ###########################
+  total_delay_months        0.0531  ###############
+  avg_pay_amt               0.0157  ####
+  pay_2                     0.0142  ####
+  pay_4                     0.0134  ####
+  util_ratio                0.0131  ###
+  limit_bal                 0.0129  ###
+  avg_bill_amt              0.0127  ###
+=======================================================

@@ -1,0 +1,43 @@
+name: Atlas MLOps Continuous Integration
+
+# Trigger this pipeline automatically on every git push or pull request to the main branch
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  continuous-integration:
+    runs-on: ubuntu-latest
+
+    steps:
+    # Step 1: Check out the project code repository from GitHub
+    - name: Checkout Code
+      uses: actions/checkout@v3
+
+    # Step 2: Spin up a standardized Python 3.12 environment in the cloud
+    - name: Set up Python 3.12
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.12'
+
+    # Step 3: Cache pip dependencies to speed up future pipeline runs
+    - name: Cache Pip Dependencies
+      uses: actions/cache@v3
+      with:
+        path: ~/.cache/pip
+        key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
+        restore-keys: |
+          ${{ runner.os }}-pip-
+
+    # Step 4: Install all enterprise framework dependencies
+    - name: Install Dependencies
+      run: |
+        python -m pip install --upgrade pip
+        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+    # Step 5: Run your automated unit test suite via Pytest
+    - name: Execute Automated Test Suite
+      run: |
+        pytest -v

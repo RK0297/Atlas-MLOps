@@ -1,0 +1,80 @@
+_wandb:
+    value:
+        cli_version: 0.27.0
+        e:
+            uavlbb9g54bectq5uktrbh7gk41ugj2b:
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 14
+                cpu_count_logical: 20
+                cudaVersion: "13.1"
+                disk:
+                    /:
+                        total: "509721178112"
+                        used: "271721435136"
+                email: radhebharuka29@gmail.com
+                executable: C:\Users\Radhakrishna\AppData\Local\Programs\Python\Python312\python.exe
+                gpu: NVIDIA GeForce RTX 4060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 3072
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4060 Laptop GPU
+                      uuid: GPU-1daccf32-f114-f860-7bdf-a6f0f32cd883
+                host: LAPTOP-FQ7R0K7P
+                memory:
+                    total: "25463480320"
+                os: Windows-11-10.0.26200-SP0
+                program: c:\Users\Radhakrishna\Desktop\Projects\Atlas-MLOps\train.py
+                python: CPython 3.12.0
+                root: C:\Users\Radhakrishna\Desktop\Projects\Atlas-MLOps
+                startedAt: "2026-05-22T19:52:44.884638Z"
+                writerId: uavlbb9g54bectq5uktrbh7gk41ugj2b
+        m: []
+        python_version: 3.12.0
+        t:
+            "1":
+                - 5
+                - 6
+                - 53
+            "2":
+                - 5
+                - 6
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.12.0
+            "5": 0.27.0
+            "8":
+                - 3
+            "12": 0.27.0
+            "13": windows-amd64
+colsample_bytree:
+    value: 0.75
+cv_folds:
+    value: 5
+gamma:
+    value: 1.5
+learning_rate:
+    value: 0.04
+max_depth:
+    value: 5
+min_child_weight:
+    value: 10
+n_estimators:
+    value: 500
+random_state:
+    value: 42
+reg_alpha:
+    value: 0.1
+reg_lambda:
+    value: 1.5
+scale_pos_weight:
+    value: 3.5
+subsample:
+    value: 0.8
+test_size:
+    value: 0.2

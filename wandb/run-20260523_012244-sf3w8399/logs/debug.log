@@ -1,0 +1,24 @@
+2026-05-23 01:22:44,888 INFO    MainThread:32848 [wandb_setup.py:_flush():81] Current SDK version is 0.27.0
+2026-05-23 01:22:44,888 INFO    MainThread:32848 [wandb_setup.py:_flush():81] Configure stats pid to 32848
+2026-05-23 01:22:44,888 INFO    MainThread:32848 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-05-23 01:22:44,888 INFO    MainThread:32848 [wandb_init.py:setup_run_log_directory():723] Logging user logs to C:\Users\Radhakrishna\Desktop\Projects\Atlas-MLOps\wandb\run-20260523_012244-sf3w8399\logs\debug.log
+2026-05-23 01:22:44,888 INFO    MainThread:32848 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to C:\Users\Radhakrishna\Desktop\Projects\Atlas-MLOps\wandb\run-20260523_012244-sf3w8399\logs\debug-internal.log
+2026-05-23 01:22:44,906 INFO    MainThread:32848 [wandb_init.py:init():851] calling init triggers
+2026-05-23 01:22:44,906 INFO    MainThread:32848 [wandb_init.py:init():856] wandb.init called with sweep_config: {}
+config: {'n_estimators': 500, 'max_depth': 5, 'learning_rate': 0.04, 'subsample': 0.8, 'colsample_bytree': 0.75, 'min_child_weight': 10, 'gamma': 1.5, 'reg_alpha': 0.1, 'reg_lambda': 1.5, 'scale_pos_weight': 3.5, 'test_size': 0.2, 'random_state': 42, 'cv_folds': 5, '_wandb': {}}
+2026-05-23 01:22:44,906 INFO    MainThread:32848 [wandb_init.py:init():899] starting backend
+2026-05-23 01:22:47,416 INFO    MainThread:32848 [wandb_init.py:init():914] sending inform_init request
+2026-05-23 01:22:49,720 INFO    MainThread:32848 [wandb_init.py:init():919] backend started and connected
+2026-05-23 01:22:49,731 INFO    MainThread:32848 [wandb_init.py:init():989] updated telemetry
+2026-05-23 01:22:49,734 INFO    MainThread:32848 [wandb_init.py:init():1012] communicating run to backend with 90.0 second timeout
+2026-05-23 01:22:50,280 INFO    MainThread:32848 [wandb_init.py:init():1057] starting run threads in backend
+2026-05-23 01:22:50,494 INFO    MainThread:32848 [wandb_run.py:_console_start():2509] atexit reg
+2026-05-23 01:22:50,494 INFO    MainThread:32848 [wandb_run.py:_redirect():2359] redirect: wrap_raw
+2026-05-23 01:22:50,494 INFO    MainThread:32848 [wandb_run.py:_redirect():2428] Wrapping output streams.
+2026-05-23 01:22:50,494 INFO    MainThread:32848 [wandb_run.py:_redirect():2451] Redirects installed.
+2026-05-23 01:22:50,498 INFO    MainThread:32848 [wandb_init.py:init():1095] run started, returning control to user process
+2026-05-23 01:22:58,508 INFO    MainThread:32848 [wandb_run.py:_finish():2271] finishing run radhebharuka29-iiit-dharwad/Atlas-MLOps/sf3w8399
+2026-05-23 01:22:58,509 INFO    MainThread:32848 [wandb_run.py:_atexit_cleanup():2476] got exitcode: 0
+2026-05-23 01:22:58,509 INFO    MainThread:32848 [wandb_run.py:_restore():2458] restore
+2026-05-23 01:22:58,509 INFO    MainThread:32848 [wandb_run.py:_restore():2464] restore done
+2026-05-23 01:23:01,616 INFO    MainThread:32848 [wandb_run.py:_footer_sync_info():3877] logging synced files

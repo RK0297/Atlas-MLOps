@@ -1,0 +1,1 @@
+{"holdout_accuracy":0.7608333333333334,"holdout_roc_auc":0.7794705946763066,"_wandb":{"runtime":8},"_runtime":8,"cv_accuracy_mean":0.7635333333333334,"cv_roc_auc_mean":0.7832877390987498,"_timestamp":1.779479352753558e+09,"_step":0}
