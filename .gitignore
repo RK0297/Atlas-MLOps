@@ -6,7 +6,6 @@ venv/
 .venv/
 
 # Heavy Machine Learning artifacts & Data
-*.joblib
 *.pkl
 *.csv
 *.html
