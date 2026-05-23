@@ -1,0 +1,17 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "CPython 3.12.0",
+  "startedAt": "2026-05-23T11:44:25.706762Z",
+  "program": "c:\\Users\\Radhakrishna\\Desktop\\Projects\\Atlas-MLOps\\train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "git": {
+    "remote": "https://github.com/RK0297/Atlas-MLOps.git",
+    "commit": "a97312c88cab85a693099ce38c8c8feb8d5de365"
+  },
+  "email": "radhebharuka29@gmail.com",
+  "root": "C:\\Users\\Radhakrishna\\Desktop\\Projects\\Atlas-MLOps",
+  "host": "LAPTOP-FQ7R0K7P",
+  "executable": "C:\\Users\\Radhakrishna\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "writerId": "9q85z205af0cdr68qr926u0oc5srz3bd"
+}

@@ -1,0 +1,40 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "CPython 3.12.0",
+  "startedAt": "2026-05-23T11:46:17.620073Z",
+  "program": "c:\\Users\\Radhakrishna\\Desktop\\Projects\\Atlas-MLOps\\train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "git": {
+    "remote": "https://github.com/RK0297/Atlas-MLOps.git",
+    "commit": "a97312c88cab85a693099ce38c8c8feb8d5de365"
+  },
+  "email": "radhebharuka29@gmail.com",
+  "root": "C:\\Users\\Radhakrishna\\Desktop\\Projects\\Atlas-MLOps",
+  "host": "LAPTOP-FQ7R0K7P",
+  "executable": "C:\\Users\\Radhakrishna\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "cpu_count": 14,
+  "cpu_count_logical": 20,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "509721178112",
+      "used": "270231961600"
+    }
+  },
+  "memory": {
+    "total": "25463480320"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "memoryTotal": "8585740288",
+      "cudaCores": 3072,
+      "architecture": "Ada",
+      "uuid": "GPU-1daccf32-f114-f860-7bdf-a6f0f32cd883"
+    }
+  ],
+  "cudaVersion": "13.1",
+  "writerId": "434txgdhmpifuij2adiif74x9ufm7125"
+}

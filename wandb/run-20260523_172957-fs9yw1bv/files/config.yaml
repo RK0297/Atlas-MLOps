@@ -1,0 +1,65 @@
+_wandb:
+    value:
+        cli_version: 0.27.0
+        e:
+            6prvjz9cbo750m6gv0d8nl8nrckcwvy0:
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 14
+                cpu_count_logical: 20
+                cudaVersion: "13.1"
+                disk:
+                    /:
+                        total: "509721178112"
+                        used: "275324227584"
+                email: radhebharuka29@gmail.com
+                executable: C:\Users\Radhakrishna\AppData\Local\Programs\Python\Python312\python.exe
+                git:
+                    commit: a97312c88cab85a693099ce38c8c8feb8d5de365
+                    remote: https://github.com/RK0297/Atlas-MLOps.git
+                gpu: NVIDIA GeForce RTX 4060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 3072
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4060 Laptop GPU
+                      uuid: GPU-1daccf32-f114-f860-7bdf-a6f0f32cd883
+                host: LAPTOP-FQ7R0K7P
+                memory:
+                    total: "25463480320"
+                os: Windows-11-10.0.26200-SP0
+                program: C:\Users\Radhakrishna\Desktop\Projects\Atlas-MLOps\train.py
+                python: CPython 3.12.0
+                root: C:\Users\Radhakrishna\Desktop\Projects\Atlas-MLOps
+                startedAt: "2026-05-23T11:59:57.824236Z"
+                writerId: 6prvjz9cbo750m6gv0d8nl8nrckcwvy0
+        m: []
+        python_version: 3.12.0
+        t:
+            "1":
+                - 5
+                - 6
+                - 53
+            "2":
+                - 5
+                - 6
+                - 53
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.12.0
+            "5": 0.27.0
+            "8":
+                - 3
+            "10":
+                - 20
+            "12": 0.27.0
+            "13": windows-amd64
+learning_rate:
+    value: 0.1
+max_depth:
+    value: 5
+n_estimators:
+    value: 150

@@ -1,0 +1,16 @@
+# Python environment files
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# Heavy Machine Learning artifacts & Data
+*.joblib
+*.pkl
+*.csv
+*.html
+
+# OS specific files
+.DS_Store
+Thumbs.db
